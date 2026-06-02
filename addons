@@ -1,0 +1,1222 @@
+Got it — you want a **clean definition-heavy revision sheet (not explanations, not examples unless needed, just crisp definitions + key syntax)** for the *later JS topics*. Here you go.
+
+---
+
+# 🚀 ADVANCED JAVASCRIPT – DEFINITIONS + SYNTAX SHEET
+
+---
+
+# 🔁 LOOPS
+
+## for loop
+
+**Definition:** Executes a block of code a fixed number of times.
+
+```js
+for (initialization; condition; increment) { }
+```
+
+---
+
+## while loop
+
+**Definition:** Executes code while condition is true.
+
+```js
+while (condition) { }
+```
+
+---
+
+## do...while loop
+
+**Definition:** Executes code at least once, then repeats while condition is true.
+
+```js
+do { } while (condition);
+```
+
+---
+
+## for...in loop
+
+**Definition:** Iterates over object keys.
+
+```js
+for (let key in object) { }
+```
+
+---
+
+## for...of loop
+
+**Definition:** Iterates over iterable values (arrays, strings).
+
+```js
+for (let value of iterable) { }
+```
+
+---
+
+# ⚡ ARRAY METHODS
+
+## map()
+
+**Definition:** Returns a new array by transforming each element.
+
+```js
+array.map(callback)
+```
+
+---
+
+## filter()
+
+**Definition:** Returns elements that satisfy a condition.
+
+```js
+array.filter(callback)
+```
+
+---
+
+## reduce()
+
+**Definition:** Reduces array to a single value.
+
+```js
+array.reduce((acc, curr) => {}, initialValue)
+```
+
+---
+
+## find()
+
+**Definition:** Returns first matching element.
+
+```js
+array.find(callback)
+```
+
+---
+
+## some()
+
+**Definition:** Returns true if at least one element passes condition.
+
+```js
+array.some(callback)
+```
+
+---
+
+## every()
+
+**Definition:** Returns true if all elements pass condition.
+
+```js
+array.every(callback)
+```
+
+---
+
+## splice()
+
+**Definition:** Adds/removes elements from array (modifies original).
+
+```js
+array.splice(start, deleteCount, items)
+```
+
+---
+
+## slice()
+
+**Definition:** Returns shallow copy of portion of array.
+
+```js
+array.slice(start, end)
+```
+
+---
+
+# 🧠 OBJECTS
+
+## Object
+
+**Definition:** Collection of key-value pairs.
+
+```js
+const obj = { key: value };
+```
+
+---
+
+## Property access
+
+```js
+obj.key
+obj["key"]
+```
+
+---
+
+## Object destructuring
+
+**Definition:** Extract properties into variables.
+
+```js
+const { key } = obj;
+```
+
+---
+
+## Spread operator
+
+**Definition:** Copies properties of object.
+
+```js
+const copy = { ...obj };
+```
+
+---
+
+## Computed property
+
+**Definition:** Dynamically sets object key.
+
+```js
+{ [key]: value }
+```
+
+---
+
+# 🧩 FUNCTIONS
+
+## Function
+
+**Definition:** Block of reusable code.
+
+```js
+function name() { }
+```
+
+---
+
+## Function expression
+
+**Definition:** Function stored in variable.
+
+```js
+const fn = function() {};
+```
+
+---
+
+## Arrow function
+
+**Definition:** Short syntax function.
+
+```js
+const fn = () => {};
+```
+
+---
+
+## Higher-order function
+
+**Definition:** Function that takes or returns another function.
+
+```js
+function fn(callback) {}
+```
+
+---
+
+## Callback function
+
+**Definition:** Function passed as argument.
+
+---
+
+## IIFE
+
+**Definition:** Function that runs immediately after creation.
+
+```js
+(function(){})();
+```
+
+---
+
+## Default parameters
+
+**Definition:** Assigns default values to parameters.
+
+```js
+function fn(a = 0) {}
+```
+
+---
+
+## Rest parameters
+
+**Definition:** Collects multiple arguments into array.
+
+```js
+function fn(...args) {}
+```
+
+---
+
+# 🧠 CLOSURE
+
+## Closure
+
+**Definition:** Function that remembers its lexical scope even after outer function executes.
+
+```js
+function outer() {
+  return function inner() {};
+}
+```
+
+---
+
+# 🏗️ OOP (OBJECT ORIENTED PROGRAMMING)
+
+## Class
+
+**Definition:** Blueprint for creating objects.
+
+```js
+class ClassName { }
+```
+
+---
+
+## Constructor
+
+**Definition:** Special method used to initialize object.
+
+```js
+constructor() { }
+```
+
+---
+
+## Object instantiation
+
+```js
+new ClassName()
+```
+
+---
+
+## Inheritance
+
+**Definition:** One class acquires properties of another.
+
+```js
+class Child extends Parent {}
+```
+
+---
+
+## Method overriding
+
+**Definition:** Child class redefines parent method.
+
+---
+
+## super keyword
+
+**Definition:** Calls parent class constructor/method.
+
+```js
+super()
+```
+
+---
+
+## Prototype
+
+**Definition:** Mechanism for sharing methods between objects.
+
+```js
+Object.prototype.method = function() {}
+```
+
+---
+
+# ⚠️ ERROR HANDLING
+
+## try-catch
+
+**Definition:** Handles runtime errors.
+
+```js
+try { }
+catch (error) { }
+```
+
+---
+
+## finally
+
+**Definition:** Executes regardless of error.
+
+```js
+finally { }
+```
+
+---
+
+# ⏳ ASYNC JAVASCRIPT
+
+## Promise
+
+**Definition:** Object representing eventual completion/failure of async operation.
+
+```js
+new Promise((resolve, reject) => {})
+```
+
+---
+
+## Promise states
+
+* pending
+* fulfilled
+* rejected
+
+---
+
+## async function
+
+**Definition:** Function that returns a Promise.
+
+```js
+async function fn() {}
+```
+
+---
+
+## await
+
+**Definition:** Pauses execution until promise resolves.
+
+```js
+await promise
+```
+
+---
+
+# 🌐 DOM (DOCUMENT OBJECT MODEL)
+
+## DOM
+
+**Definition:** Tree-like structure of HTML document.
+
+---
+
+## Selectors
+
+```js
+document.getElementById()
+document.querySelector()
+document.querySelectorAll()
+```
+
+---
+
+## DOM manipulation
+
+```js
+element.innerHTML
+element.textContent
+element.style
+```
+
+---
+
+## Create element
+
+```js
+document.createElement("div")
+```
+
+---
+
+## Append element
+
+```js
+parent.appendChild(child)
+```
+
+---
+
+# 🎯 EVENTS
+
+## Event listener
+
+**Definition:** Executes code when event occurs.
+
+```js
+element.addEventListener("click", fn);
+```
+
+---
+
+## Event object
+
+**Definition:** Contains details of event.
+
+```js
+function(e) {}
+```
+
+---
+
+## Event bubbling
+
+**Definition:** Event propagates from child → parent.
+
+---
+
+## Event capturing
+
+**Definition:** Event propagates from parent → child.
+
+---
+
+# 📦 JSON
+
+## JSON
+
+**Definition:** Lightweight data format for storing/transferring data.
+
+```js
+JSON.stringify()
+JSON.parse()
+```
+
+---
+
+# 📅 DATE
+
+## Date object
+
+**Definition:** Used to work with dates/time.
+
+```js
+new Date()
+```
+
+---
+
+# 🔥 KEY TERMINOLOGIES (FAST REVISION)
+
+* **Synchronous:** Executes line by line
+* **Asynchronous:** Executes independently
+* **Hoisting:** Variables/functions moved to top
+* **Lexical scope:** Scope determined by location in code
+* **Execution context:** Environment where code runs
+* **Event loop:** Handles async operations
+
+---
+
+# ⭐ 25 IMPORTANT JS INTERVIEW QUESTIONS (SHORT ANSWERS)
+
+1. var vs let vs const → scope + reassign rules
+2. What is hoisting → declarations moved up
+3. What is closure → function + lexical scope
+4. What is callback → function passed as argument
+5. What is promise → async result handler
+6. async/await → cleaner promise handling
+7. DOM → HTML structure representation
+8. event bubbling → child to parent propagation
+9. event capturing → parent to child
+10. == vs === → type + value vs only value
+11. null vs undefined → intentional vs unassigned
+12. map vs forEach → returns array vs nothing
+13. filter → condition-based array
+14. reduce → single output from array
+15. this keyword → current object reference
+16. prototype → shared object methods
+17. class → blueprint for objects
+18. inheritance → parent-child relation
+19. try-catch → error handling
+20. synchronous vs async → blocking vs non-blocking
+21. setTimeout → delayed execution
+22. event loop → async task manager
+23. JSON → data exchange format
+24. arrow function → short syntax function
+25. higher-order function → function operating on functions
+
+---
+
+Here are **50 JavaScript interview questions with clear answers** (beginner → intermediate level). You can use this for revision before interviews 👇
+
+---
+
+# 🧠 50 JavaScript Interview Questions & Answers
+
+---
+
+## 🔰 Basics
+
+### 1. What is JavaScript?
+
+JavaScript is a scripting language used to make web pages interactive.
+
+---
+
+### 2. Is JavaScript compiled or interpreted?
+
+It is **interpreted (but modern engines use JIT compilation)**.
+
+---
+
+### 3. What is ECMAScript?
+
+It is the standard specification of JavaScript.
+
+---
+
+### 4. Difference between JavaScript and Java?
+
+* JS: scripting, web-based
+* Java: compiled, backend language
+
+---
+
+### 5. What are data types in JS?
+
+Primitive + Reference types.
+
+---
+
+## 🔢 Variables
+
+### 6. Difference between var, let, const?
+
+* var → function scoped
+* let → block scoped
+* const → constant value
+
+---
+
+### 7. What is hoisting?
+
+Variable and function declarations are moved to the top during execution.
+
+---
+
+### 8. Why is let better than var?
+
+Because it avoids scope issues.
+
+---
+
+## 🔣 Operators
+
+### 9. Difference between == and ===?
+
+* == → checks value
+* === → checks value + type
+
+---
+
+### 10. What is NaN?
+
+Not a Number (invalid numeric operation result).
+
+---
+
+## 🔁 Conditions
+
+### 11. What is conditional statement?
+
+Used for decision making (if, else, switch).
+
+---
+
+### 12. Difference between if-else and switch?
+
+Switch is cleaner for multiple fixed values.
+
+---
+
+## 🔄 Loops
+
+### 13. Types of loops in JS?
+
+for, while, do-while
+
+---
+
+### 14. What is break?
+
+Stops loop execution.
+
+---
+
+### 15. What is continue?
+
+Skips current iteration.
+
+---
+
+## ⚙️ Functions
+
+### 16. What is a function?
+
+Reusable block of code.
+
+---
+
+### 17. Arrow function?
+
+```js
+const add = () => {}
+```
+
+---
+
+### 18. Difference between normal and arrow function?
+
+Arrow functions don’t have their own `this`.
+
+---
+
+### 19. What is callback function?
+
+Function passed as argument to another function.
+
+---
+
+## 🧩 Objects
+
+### 20. What is object?
+
+Collection of key-value pairs.
+
+---
+
+### 21. How to access object values?
+
+dot notation or bracket notation.
+
+---
+
+### 22. What is `this` keyword?
+
+Refers to current object.
+
+---
+
+## 📦 Arrays
+
+### 23. What is array?
+
+Collection of elements.
+
+---
+
+### 24. Common array methods?
+
+push, pop, map, filter, reduce
+
+---
+
+### 25. Difference between map and forEach?
+
+* map → returns new array
+* forEach → no return
+
+---
+
+## 🏗 OOP
+
+### 26. What is class?
+
+Blueprint for objects.
+
+---
+
+### 27. What is constructor?
+
+Initializes object.
+
+---
+
+### 28. What is inheritance?
+
+One class acquiring properties of another.
+
+---
+
+### 29. What is overriding?
+
+Child class replacing parent method.
+
+---
+
+## 🌐 DOM
+
+### 30. What is DOM?
+
+Tree representation of HTML.
+
+---
+
+### 31. How to select element?
+
+getElementById, querySelector
+
+---
+
+### 32. Difference between innerText and innerHTML?
+
+* innerText → text only
+* innerHTML → includes HTML tags
+
+---
+
+### 33. What is event listener?
+
+Function that runs on event trigger.
+
+---
+
+### 34. Example of event listener?
+
+```js
+button.addEventListener("click", () => {})
+```
+
+---
+
+## 🎯 Events
+
+### 35. What is event bubbling?
+
+Event propagates from child to parent.
+
+---
+
+### 36. What is preventDefault?
+
+Stops default browser behavior.
+
+---
+
+## ⚡ Async JS
+
+### 37. What is promise?
+
+Object representing future value.
+
+---
+
+### 38. States of promise?
+
+pending, resolved, rejected
+
+---
+
+### 39. What is async/await?
+
+Cleaner way to handle promises.
+
+---
+
+### 40. What is fetch?
+
+Used to call APIs.
+
+---
+
+## 🚨 Error Handling
+
+### 41. What is try-catch?
+
+Used to handle runtime errors.
+
+---
+
+### 42. Syntax?
+
+```js
+try {} catch(error) {}
+```
+
+---
+
+## 🧠 Advanced Basics
+
+### 43. What is closure?
+
+Function that remembers outer variables.
+
+---
+
+### 44. What is scope?
+
+Area where variable is accessible.
+
+---
+
+### 45. Types of scope?
+
+Global, local, block
+
+---
+
+### 46. What is JSON?
+
+Data format used for APIs.
+
+---
+
+### 47. Convert object to JSON?
+
+JSON.stringify()
+
+---
+
+### 48. Convert JSON to object?
+
+JSON.parse()
+
+---
+
+### 49. What is setTimeout?
+
+Runs code after delay.
+
+---
+
+### 50. What is setInterval?
+
+Runs code repeatedly.
+
+---
+
+
+For a **3-year experienced JavaScript developer**, interview coding questions usually focus on:
+
+* DOM + logic
+* Array/string manipulation
+* Async JS (promises, async/await)
+* Closures, scope
+* Real-world problems (debounce, throttle, deep copy, etc.)
+
+Here are **25 important coding interview questions with answers + code** 👇
+
+---
+
+# 🚀 25 JavaScript Coding Interview Questions (3 YOE Level)
+
+---
+
+## 1. Reverse a string
+
+```js
+function reverseString(str) {
+  return str.split("").reverse().join("");
+}
+```
+
+---
+
+## 2. Check palindrome
+
+```js
+function isPalindrome(str) {
+  return str === str.split("").reverse().join("");
+}
+```
+
+---
+
+## 3. Find largest number in array
+
+```js
+function max(arr) {
+  return Math.max(...arr);
+}
+```
+
+---
+
+## 4. Remove duplicates from array
+
+```js
+function removeDuplicates(arr) {
+  return [...new Set(arr)];
+}
+```
+
+---
+
+## 5. Flatten array
+
+```js
+function flatten(arr) {
+  return arr.flat(Infinity);
+}
+```
+
+---
+
+## 6. Count frequency of elements
+
+```js
+function countFreq(arr) {
+  let map = {};
+  for (let i of arr) {
+    map[i] = (map[i] || 0) + 1;
+  }
+  return map;
+}
+```
+
+---
+
+## 7. Find first non-repeating character
+
+```js
+function firstUnique(str) {
+  let map = {};
+  for (let ch of str) {
+    map[ch] = (map[ch] || 0) + 1;
+  }
+  for (let ch of str) {
+    if (map[ch] === 1) return ch;
+  }
+}
+```
+
+---
+
+## 8. Debounce function
+
+```js
+function debounce(fn, delay) {
+  let timer;
+  return function (...args) {
+    clearTimeout(timer);
+    timer = setTimeout(() => fn.apply(this, args), delay);
+  };
+}
+```
+
+---
+
+## 9. Throttle function
+
+```js
+function throttle(fn, limit) {
+  let inThrottle;
+  return function () {
+    if (!inThrottle) {
+      fn.apply(this, arguments);
+      inThrottle = true;
+      setTimeout(() => inThrottle = false, limit);
+    }
+  };
+}
+```
+
+---
+
+## 10. Deep clone object
+
+```js
+function deepClone(obj) {
+  return JSON.parse(JSON.stringify(obj));
+}
+```
+
+---
+
+## 11. Check even or odd
+
+```js
+const isEven = n => n % 2 === 0;
+```
+
+---
+
+## 12. Sum of array
+
+```js
+function sum(arr) {
+  return arr.reduce((a,b) => a + b, 0);
+}
+```
+
+---
+
+## 13. Factorial
+
+```js
+function fact(n) {
+  return n <= 1 ? 1 : n * fact(n - 1);
+}
+```
+
+---
+
+## 14. Fibonacci series
+
+```js
+function fib(n) {
+  let a = 0, b = 1, result = [];
+  for (let i = 0; i < n; i++) {
+    result.push(a);
+    [a, b] = [b, a + b];
+  }
+  return result;
+}
+```
+
+---
+
+## 15. Check anagram
+
+```js
+function isAnagram(a, b) {
+  return a.split("").sort().join("") === b.split("").sort().join("");
+}
+```
+
+---
+
+## 16. Find missing number
+
+```js
+function missing(arr) {
+  let n = arr.length + 1;
+  let total = (n * (n + 1)) / 2;
+  let sum = arr.reduce((a,b) => a + b, 0);
+  return total - sum;
+}
+```
+
+---
+
+## 17. Remove falsy values
+
+```js
+function clean(arr) {
+  return arr.filter(Boolean);
+}
+```
+
+---
+
+## 18. Chunk array
+
+```js
+function chunk(arr, size) {
+  let res = [];
+  for (let i = 0; i < arr.length; i += size) {
+    res.push(arr.slice(i, i + size));
+  }
+  return res;
+}
+```
+
+---
+
+## 19. Rotate array
+
+```js
+function rotate(arr, k) {
+  k = k % arr.length;
+  return arr.slice(-k).concat(arr.slice(0, -k));
+}
+```
+
+---
+
+## 20. Promise example
+
+```js
+let p = new Promise((resolve) => {
+  setTimeout(() => resolve("Done"), 1000);
+});
+```
+
+---
+
+## 21. Async/Await example
+
+```js
+async function getData() {
+  let res = await fetch("https://api.example.com");
+  let data = await res.json();
+  return data;
+}
+```
+
+---
+
+## 22. Event listener example
+
+```js
+button.addEventListener("click", () => {
+  console.log("clicked");
+});
+```
+
+---
+
+## 23. Closure example
+
+```js
+function outer() {
+  let count = 0;
+  return function inner() {
+    count++;
+    return count;
+  };
+}
+```
+
+---
+
+## 24. Remove element from array
+
+```js
+function remove(arr, val) {
+  return arr.filter(x => x !== val);
+}
+```
+
+---
+
+## 25. Find intersection of arrays
+
+```js
+function intersection(a, b) {
+  return a.filter(x => b.includes(x));
+}
+```
+
+---
+
+# 🔥 What companies test from this level
+
+They don’t just ask syntax, they check:
+
+* logic building
+* edge cases
+* performance thinking
+* async understanding
+* DOM manipulation ability
+
+---
