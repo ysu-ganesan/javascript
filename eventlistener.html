@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Listener</title>
+</head>
+
+<body>
+    <a href="index.html">DOM</a>
+    <br>
+    <br>
+    <button id="sj">iruku</button>
+
+    <Script>
+        let btn = document.getElementById('sj');
+
+        // btn.addEventListener('click', (event) => {
+        //     btn.textContent = 'Aana illa';
+        //     console.log('clicked');
+        // })
+
+        // btn.addEventListener('mouseover', (event) => {
+        //     btn.textContent = 'oru vela irukumo';
+        //     console.log('hovered');
+        // })
+
+        // btn.addEventListener('mouseout', (event) => {
+        //     btn.textContent = 'iruku';
+        //     console.log('left');
+        // })
+
+        document.addEventListener('keydown', (event) => {
+            // btn.textContent = 'oru vela irukumo';
+            console.log(event.key);
+            switch (event.key) {
+                case 'ArrowUp':
+                    btn.textContent = Number(btn.textContent) + 1;
+                    break;
+                case 'ArrowDown':
+                    btn.textContent = Number(btn.textContent) - 1;
+                    break;
+            }
+        })
+    </Script>
+</body>
+
+</html>

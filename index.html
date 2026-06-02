@@ -1,18 +1,52 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-    <title>Age Checker</title>
+    <title>Ysu</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
 
-    <h1>Age Eligibility Checker</h1>
+<body>
+    <!-- <h1>Age Eligibility Checker</h1>
 
     <input type="text" id="ageInput" placeholder="Enter your age">
     <button onclick="checkAge()">Check</button>
 
     <p id="result"></p>
 
-    <script src="script.js"></script>
+    <script src="script.js"></script> -->
+
+    <h1 id="head">Hello</h1>
+    <div id="box" class="header">
+    </div>
+
+    <a href="eventlistener.html">event listener</a>
+    <a href="to-do-list.html">To-Do List</a>
+
+    <script>
+        let element = document.getElementById("box");
+        // element.textContent += 'Vaishu';
+
+        // element.className = 'bodyclass';
+        // element.style.backgroundColor = 'red';
+        // element.innerHTML += '<p><b>Vaishu</b></p>';
+        // console.log(element.textContent);
+        // console.log(document.title);
+
+
+        // let element = document.getElementsByClassName('header');
+        // console.log(element[0]);
+
+        // let element = document.querySelector('h1');
+        // console.log(element);
+
+
+        let para = document.createElement('p');
+        para.id = 'newPara';
+        para.textContent = 'This is a new paragraph.';
+        element.append(para); //prepend(para) for adding in the beginning
+        console.log(para);
+    </script>
 </body>
+
 </html>
