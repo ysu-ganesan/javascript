@@ -1,0 +1,111 @@
+Time Stamps
+00:00:00 - Introduction
+00:00:41 - What is JavaScript ?
+00:04:04 - Why is it called JavaScript ?
+00:05:25 - How it started ? VS How it is going ?
+00:06:48 - JavaScript Engine
+00:09:02 - Ecma Script
+00:11:15 - Trivia Question - 1
+00:11:38 - Trivia Answer - 1
+00:12:42 - Environment Setup
+00:15:21 - Hello World in JavaScript
+00:24:51 - Trivia Question - 2
+00:25:20 - Trivia Answer - 2
+00:26:20 - External JavaScript Files
+00:33:56 - Alerts in JavaScript 
+00:40:37 - Trivia Question - 3
+00:41:04 - Installing Node JS
+00:54:59 - Trivia Question - 4
+00:55:46 - Comments in JavaScript
+01:05:23 - Trivia Question - 5
+01:05:32 - Variables in JavaScript
+01:30:15 - Trivia Question - 6
+01:30:54 - Trivia Answer - 6
+01:32:38 - Constants in JavaScript
+01:44:31 - Trivia Question - 7
+01:44:52 - Trivia Answer - 7
+01:46:28 - Data Types in JavaScript
+01:47:14 - Number Data Type in JavaScript
+01:59:39 - Trivia Question - 8
+02:00:00 - Trivia Answer - 8
+02:00:49 - Big Int Data Type in JavaScript
+02:07:14 - Trivia Question - 9
+02:08:04 - Trivia Answer - 9
+02:10:13 - String Data Type in JavaScript
+02:22:24 - Trivia Question - 10
+02:22:43 - Trivia Answer - 10
+02:24:24 - Boolean Data Type in JavaScript
+02:26:28 - null Data Type in JavaScript
+02:27:44 - Undefined Data Type in JavaScript
+02:33:24 - Trivia Question - 11
+02:34:10 - Trivia Answer - 11
+02:35:23 - Modal Windows in JavaScript
+02:46:55 - Trivia Question - 12
+02:47:32 - Trivia Answer - 12
+02:50:38 - Type Conversions in JavaScript
+03:09:05 - Trivia Question- 13
+03:09:22 - Trivia Answer - 13
+03:10:14 -  Operators in JavaScript
+03:27:09 - Trivia Question - 14
+03:27:50 - Trivia Answer - 14
+03:28:34 - Comparisons in JavaScript
+03:53:42 - Trivia Question - 15
+03:54:04 - Trivia Answer - 15
+03:55:15 - Conditional Statements in JavaScript
+04:13:57 - Trivia Question - 16
+04:14:32 - Trivia Answer - 16
+04:15:44 - Positive/ Negative Number Classification 
+04:22:02 - Actual Leap Year Problem 
+04:31:42 - Trivia Question - 17
+04:31:54 - Trivia Answer - 17
+04:34:09 - Logical Operators in JavaScript
+04:55:59 - Trivia Question - 18
+04:56:31 - Trivia Answer - 18
+04:57:41 - Loops in JavaScript
+05:14:50 - Factorial and Sum of N numbers
+05:23:54 - Trivia Question - 19
+05:24:06 - Trivia Answer - 19
+05:25:09 - Jump Statements in JavaScript
+05:30:09 - Switch Statement in JavaScript
+05:37:10 - Trivia Question - 20
+05:37:20 - Trivia Answer - 20
+05:39:55 - Functions in JavaScript
+06:02:30 - Trivia Question - 21
+06:02:55 - Trivia Answer - 21
+06:07:25 - Assigning a function to a variable
+06:11:54 - Arrow Functions in JavaScript
+06:14:26 - Callbacks in JavaScript
+06:22:08 - Trivia Question - 22
+06:22:25 - Trivia Answers - 22
+06:23:49 - Objects in JavaScript
+06:46:25 - Trivia Question - 23
+06:47:28 - Trivia Answer - 23
+06:50:06 - In Operator in JavaScript
+06:52:40 - for in loop 
+06:56:15 - Object Reference in JavaScript
+07:08:31 - Trivia Question - 24
+07:09:06 - Trivia Answer - 24
+07:10:08 - Constructors in JavaScript
+07:21:16 - Trivia Question - 25
+07:22:17 - Trivia Answer - 25
+07:24:09 - Arrays in JavaScript
+07:45:16 - Trivia Question - 26
+07:45:30 - Trivia Answer - 26
+07:49:15 - Maps and Sets in JavaScript
+08:03:07 - Trivia Question - 27
+08:03:26 - Trivia Answer - 27
+08:04:43 - JSON format
+08:09:22 - Date formats and types in JavaScript
+08:11:57 - Recursion in JavaScript
+08:20:46 - Trivia Question - 28
+08:21:03 - Trivia Answer - 28
+08:21:56 - Class in JavaScript
+08:39:50 - Trivia Question - 29
+08:40:09 - Trivia Answer - 29
+08:41:07 - Inheritance and Overriding 
+08:56:44 - Trivia Question - 30
+08:56:58 - Error Handling in JavaScript
+09:07:27 - Promise Async and Await
+09:27:50 - Document Object Model (DOM) in JavaScript
+09:47:17 - Event Listeners in JavaScript
+09:59:12 - Todo App in JavaScript
